@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Dashboard</title>
+        <meta name="theme-color" content="#0f7b5f">
+        <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+        <link rel="manifest" href="manifest.json">
+        <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/app.css">
+        <script src="js/theme.js"></script>
+        </head>
+    <body>
+
+        <!-- Top bar: profile icon opens settings -->
+         <header class="top-bar">
+            <a class="avatar" href="settings.html" aria-label="Settngs">
+                <svg class="i" viewBox="0 0 24 24" aria-label="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6.5 18c1-2.5 3-3.5 5.5-3.5s4.5 1 5.5 3.5"/></svg>
+                </a>
+                <h1>Dashboard</h1>
+                </header>
+                
+                <main id="content" class="content">
+
+                    <!-- Activity over the last 7 days -->
+                     <section class="card" aria-labelledby="actH">
+                        <h2 id="actH">Test in the last 7 days</h2>
+                        <p class="muted" id="actSummary">No tests yet. Take your first test from the Test tab.</p>
+                        <div class="bars" id="activityBars" role="img" aria-label="Test taken per day"></div>
+                    </section>
+
+                    <!-- Exam countdown -->
+                     < class="card" aria-labelledby="exH">
+                        <h2 id="exH">Exam Countdown</h2>
+                        <div id="examView">
+                        <p class="muted">Set your exam date and we will count down the days.</p>
+                        </div>
+                        <form id="examForm" class="stack" novalidates>
+                            <div class="field">
+                                <label for="examName">Exam name</label>
+                                <input id="examName" placeholder="For example, MTS 101 exam">
+                            </div>
+                            <div class="field">
+                                <label for="examDate">Exam date</label>
+                                <input id="examDate" name="examDate" type="date">
+                            </div>
+                            <button class="btn btn-primary" type="submit">Save exam date</button>
+                            < class="status" id="examStatus" role="status" aria-live="polite"></p>
+                        </form>
+                </main>

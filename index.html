@@ -48,6 +48,48 @@
                     </button>
                   
         <span class="divider">span>or</span></div>
-        <form id="emailForm" novalidates
+        <form id="emailForm" novalidates>
+            <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required>
+            </div> p
+
+            <button type="submit" class="btn btn-primary" id="sendBtn">Send code</button>
+        </form>
+
+        <p class="status" id="startStatus"00
+
+        role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- STEP 2: enter the code from the email -->
+     <section id="stepcode" hidden>
+        <h1>Check your email</h1>
+        <p class="lead">We've sent a 6-digit code to <strong id="sentTo"></strong>.</p>
+
+        <form id="codeForm" novalidates>
+            <fieldset class="code-row">
+                <legend class="sr-only">6-digit code</legend>
+                <input class="code-box" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1">
+                <input class="code-box" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+                <input class="code-box" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+                <input class="code-box" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+                <input class="code-box" inputmode="numeric" maxlength="1" aria-label="Digit 5">
+                <input class="code-box" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+                </fieldset>
+                <button type="submit" class="btn btn-primary" id="verifyBtn">Verify and continue</button>
+                </form>
+
+                <p class="status" id="codeStatus" role="status" aria-live="polite"></p>
+
+                <p class="help">Didn't get it? Check your spam folder.<button type="button" class="btn-link" id="resendBtn">Resend code</button></p>
+                <p class="help"><button type="button" class="btn-link" id="changeEmailBtn">Use a different email</button></p>
+                </section>
+
+                <p class="fine-print">By continuing, you agree to the terms and policies.</p>
+                </div>
+                </main>
+
+                <script src="js/auth.js"></script>
     </body>
 </html>
