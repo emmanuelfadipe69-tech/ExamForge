@@ -49,4 +49,80 @@
                             <button class="btn btn-primary" type="submit">Save exam date</button>
                             < class="status" id="examStatus" role="status" aria-live="polite"></p>
                         </form>
+                    </section>
+
+                    <!-- Carlender -->
+                     <section class="card" aria-labelledby="calTitle">
+                        <div class="row between">
+                            <h2 id="calTitle">Calendar</h2>
+                            <div class="row">
+                                <button type="button" class="btn small" id="calprev" aria-label="Previos month">&lsaquo;</button>
+                                <button type="button" class="btn small" id="calNext" aria-label="Next month">&rsaquo;</button>
+                            </div>
+                        </div>
+                        <div class="cal" id="calGrid"></div>
+                        <p class="muted">A dot marks a study session. Your exam date is highlighted. Tap a day to schedule a session.</p>
+                        </section>
+
+                        <!-- Study schedule with reminders-->
+                         <h2 class="card" aria-labelledby="evnH">Study schedule</h2>
+                         <p class="muted">Add a study session and choose whether to be reminded.</p>
+                         <form id="eventForm" class="stack" novalidate>
+                            <div class="field">
+                                <label for="eventTitle">What will you study?</label>
+                                <input id="eventTitle" name="eventTitle" placeholder="For example, PHY 101 past questions">
+                            </div>
+                            <div class="grid2">
+                                <div class="field">
+                                    <label for="eventDate">Date</label>
+                                    <input id="eventDate" name="eventDate" type="date">
+                                </div>
+                                <div class="field">
+                                    <label for="eventTime">Time</label>
+                                    <input id="evenTime" name="eventTime" type="time">
+                                </div>
+                            </div>
+                            <label class="row" for="eventRemind">
+                                <input id="eventRemind" name="eventRemind" type="checkbox" checked>
+                                <span>Remind me</span>
+                                </label>
+                                <button class="btn btn-primary" type="submit">Add to schedule</button>
+                                <p class="status" id="eventStatus" role="status" aria-live="polite"></p>
+                                </form>
+                                <ul class="list" id="eventList">
+                                    <li class="muted">No upcoming sessions.</li>
+                                    </ul>
+                         </section>
+
+                         <!-- Recent tests (status: Submitted, Expired without submission, saved not submitted)-->
+                          <section class="card" aria-labelledby="hiH">
+                            <div class="row between">
+                                <h2 id="hiH">Recent tests</h2>
+                                <a class="btn-link" href="history.html">See all</a>
+                            </div>
+                            <ul class="list" id="recentTests">
+                                <li class="muted">Your finished tests will appear here</li>
+                            </ul>
+                          </section>
                 </main>
+
+                <!-- Bottom tab bar -->
+                 <nav class="tabbar" aria-label="Main">
+                    <a class="tab" href="dashboard.html" aria-current="page">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 12h8v9h-8zM3 15h8v6H3z"/></svg>
+                        <span>Dashboard</span>
+                    </a>
+                    <a class="tab" href="test.html">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM7 5H5v16h14v5h-2M9 14l2 2 4_4"/></svg>
+                        <span>Tests</span>
+                    </a>
+                    <a class="tab" href="catalog.html">
+                        <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2.5z"/></svg>
+                        <span>Catalog</span>
+                    </a>
+                    </nav>
+
+                 <script src="js/store.js"></script>
+                 <script src="js/dashboard.js"></script>
+                 </body>
+                 </html>
