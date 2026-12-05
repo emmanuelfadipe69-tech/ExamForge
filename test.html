@@ -12,4 +12,71 @@
         <link rel="stylesheet" href="css/apps.css">
         <script src="js/theme.js"></script>
         </head>
-        <bofy></bofy>heade
+        <body>
+            <header class="topbar">
+                <a class="avatar" href="settings.html" aria-hidden="Settings">
+                    <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM6.5 18c1-2.5 3-3.5 5.5-3.5s4.5 1 5.5 3.5"></svg>
+                </a>
+                <h1>Test</h1>
+            </header>
+
+            <main id="content" class="content">
+
+                <!-- LOCKED: shown when the student has no market -->
+                 <section id="lockedState" class="empty-box">
+                    <span class="plus" aria-hidden="true">+</span>
+                    <strong>Add a material to take a test</strong>
+                    <span class="muted">Upload your own material, or find one in the catalog</span>
+                    <div class="stack" style="width:100%; max-width:320px;">
+                        <a class="btn btn-primary" href="material.html">Go to materials</a>
+                        <a class="btn" href="catalog.html">Browse the catalog</a>
+                    </div>
+                 </section>
+
+                 <!-- UNLOCKED: shown once the student has at least one material (test.js switches them) -->
+                  <div id="unlockedState" hidden>
+                    <p class="muted">Choose a material to take a test on.</p>
+
+                    <section class="card" aria-label="Your materials">
+                        <ul class="list" id="testMaterialList"></ul>
+                        </section>
+
+                        <a class="btn" href="catalog.html">Browse the catalog for more</a>
+                        </div>
+
+                        <!-- One row of the list above (copied by test.js for each material)-->
+                         <template id="testRowTemplate">
+                            <li>
+                                <a class="row-link" href="exam-setup.html">
+                                    <strong class="row-title"></strong>
+                                    <div class="muted row-sub"></div>
+                                </a>
+                                <a class="btn btn-primary small row-action" href="exam-setup.html">Take a test</a>                    
+                            </li>
+                         </template>
+
+            </main>
+
+            <nav class="tabbar" aria-label="Main">
+                <a class="tab" href="dashboard.html">
+                    <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 12h8v9h-8zM3 15h8v6H3z"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a class="tab" href="test.html" aria-current="page">
+                    <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4"/></svg>
+                    <span>Test</span>
+                </a>
+                <a class="tab" href="catalog.html">
+                    <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z"/></svg>
+                    <span>Catalog</span>
+                </a>
+                <a class="tab" href="materials.html">
+                    <svg class="i" viewbox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg>
+                    <span>Materials</span>
+                </a>
+            </nav>
+
+            <script src="js/store.js"></script>
+            <script src="js/test.js"></script>
+            </body>
+            </html>
